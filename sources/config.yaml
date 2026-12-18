@@ -1,0 +1,7 @@
+sources:
+  - ParithiEarth-Regular.ufo
+familyName: "Parithi Earth"
+buildVariable: false
+buildStatic: true
+buildOTF: true
+buildWebfont: true

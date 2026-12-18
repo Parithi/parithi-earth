@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macronbelowcomb" format="2">
+  <unicode hex="0331"/>
+  <anchor x="-3" y="83" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="-127" y="0.9960472918822916" type="curve"/>
+      <point x="-119" y="-2.0039527081177084"/>
+      <point x="-66" y="1.9960472918822916"/>
+      <point x="-28" y="9.996047291882292" type="curve" smooth="yes"/>
+      <point x="1" y="15.996047291882292"/>
+      <point x="10" y="16.99604729188229"/>
+      <point x="26" y="18.99604729188229" type="curve" smooth="yes"/>
+      <point x="35" y="19.99604729188229"/>
+      <point x="48" y="21.99604729188229"/>
+      <point x="56" y="22.99604729188229" type="curve"/>
+      <point x="63" y="24.99604729188229"/>
+      <point x="81" y="26.99604729188229"/>
+      <point x="95" y="28.99604729188229" type="curve" smooth="yes"/>
+      <point x="118" y="31.99604729188229"/>
+      <point x="120" y="31.99604729188229"/>
+      <point x="127" y="38.99604729188229" type="curve" smooth="yes"/>
+      <point x="141" y="52.99604729188229"/>
+      <point x="135" y="78.99604729188229"/>
+      <point x="118" y="82.99604729188229" type="curve"/>
+      <point x="112" y="83.99604729188229"/>
+      <point x="80" y="79.99604729188229"/>
+      <point x="42" y="74.99604729188229" type="curve" smooth="yes"/>
+      <point x="35" y="73.99604729188229"/>
+      <point x="22" y="71.99604729188229"/>
+      <point x="12" y="70.99604729188229" type="curve" smooth="yes"/>
+      <point x="-3" y="68.99604729188229"/>
+      <point x="-12" y="66.99604729188229"/>
+      <point x="-41" y="60.99604729188229" type="curve" smooth="yes"/>
+      <point x="-66" y="55.99604729188229"/>
+      <point x="-93" y="52.99604729188229"/>
+      <point x="-104" y="52.99604729188229" type="curve" smooth="yes"/>
+      <point x="-129" y="52.99604729188229"/>
+      <point x="-141" y="43.99604729188229"/>
+      <point x="-141" y="24.99604729188229" type="curve" smooth="yes"/>
+      <point x="-141" y="11.996047291882292"/>
+      <point x="-136" y="4.996047291882292"/>
+    </contour>
+  </outline>
+</glyph>

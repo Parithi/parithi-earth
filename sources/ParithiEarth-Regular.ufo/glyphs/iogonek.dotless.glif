@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek.dotless" format="2">
+  <advance width="145"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="ogonekcomb" xOffset="-22" yOffset="28"/>
+  </outline>
+</glyph>

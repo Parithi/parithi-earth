@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oogonekmacron" format="2">
+  <advance width="819"/>
+  <unicode hex="01EC"/>
+  <outline>
+    <component base="O"/>
+    <component base="ogonekcomb" xOffset="552" yOffset="28"/>
+    <component base="macroncomb.case" xOffset="346" yOffset="259"/>
+  </outline>
+</glyph>

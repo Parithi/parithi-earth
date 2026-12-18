@@ -1,0 +1,8 @@
+venv/
+.venv/
+build.ninja
+.ninja_log
+instance_ufo/
+master_ufo/
+*.pyc
+.DS_Store

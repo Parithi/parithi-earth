@@ -1,0 +1,28 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@top_marks = [gravecomb acutecomb circumflexcomb tildecomb macroncomb brevecomb dotaccentcomb dieresiscomb ringcomb hungarumlautcomb caroncomb];
+@bottom_marks = [commaaccentcomb cedillacomb ogonekcomb];
+feature ccmp {
+    sub i' @top_marks by idotless;
+    sub i' @bottom_marks @top_marks by idotless;
+    sub j' @top_marks by jdotless;
+    sub j' @bottom_marks @top_marks by jdotless;
+    sub iogonek' @top_marks by iogonek.dotless;
+    sub iogonek' @bottom_marks @top_marks by iogonek.dotless;
+} ccmp;
+
+@calt_default = [e o n t s r i];
+@calt_alt1 = [e.alt01 o.alt01 n.alt01 t.alt01 s.alt01 r.alt01 i.alt01];
+@calt_alt2 = [e.alt02 o.alt02 n.alt02 t s.alt02 r.alt02 i.alt02];
+
+feature calt {
+    lookup cycle_versions {
+        sub @calt_alt1 @calt_default' by @calt_alt2;
+        sub @calt_default @calt_default' by @calt_alt1;
+    } cycle_versions;
+} calt;
+feature tnum {
+    sub [zero one two three four five six seven eight nine] by [zero.tf one.tf two.tf three.tf four.tf five.tf six.tf seven.tf eight.tf nine.tf];
+} tnum;
+
